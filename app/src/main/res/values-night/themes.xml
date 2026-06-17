@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Gymmembership" parent="android:Theme.DeviceDefault.Light.NoActionBar" />
+</resources>
